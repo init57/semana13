@@ -1,0 +1,10 @@
+C:\Users\UCA40420\Downloads\SEMANA13\SEMANA13\obj\Debug\SEMANA13.csproj.AssemblyReference.cache
+C:\Users\UCA40420\Downloads\SEMANA13\SEMANA13\obj\Debug\SEMANA13.csproj.CoreCompileInputs.cache
+C:\Users\UCA40420\Downloads\SEMANA13\SEMANA13\bin\Debug\SEMANA13.exe.config
+C:\Users\UCA40420\Downloads\SEMANA13\SEMANA13\bin\Debug\SEMANA13.exe
+C:\Users\UCA40420\Downloads\SEMANA13\SEMANA13\bin\Debug\SEMANA13.pdb
+C:\Users\UCA40420\Downloads\SEMANA13\SEMANA13\bin\Debug\Clases.dll
+C:\Users\UCA40420\Downloads\SEMANA13\SEMANA13\bin\Debug\Clases.pdb
+C:\Users\UCA40420\Downloads\SEMANA13\SEMANA13\obj\Debug\SEMANA13.csproj.Up2Date
+C:\Users\UCA40420\Downloads\SEMANA13\SEMANA13\obj\Debug\SEMANA13.exe
+C:\Users\UCA40420\Downloads\SEMANA13\SEMANA13\obj\Debug\SEMANA13.pdb

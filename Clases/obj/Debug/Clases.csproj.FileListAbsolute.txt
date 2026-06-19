@@ -1,0 +1,6 @@
+C:\Users\UCA40420\Downloads\SEMANA13\Clases\obj\Debug\Clases.csproj.AssemblyReference.cache
+C:\Users\UCA40420\Downloads\SEMANA13\Clases\obj\Debug\Clases.csproj.CoreCompileInputs.cache
+C:\Users\UCA40420\Downloads\SEMANA13\Clases\bin\Debug\Clases.dll
+C:\Users\UCA40420\Downloads\SEMANA13\Clases\bin\Debug\Clases.pdb
+C:\Users\UCA40420\Downloads\SEMANA13\Clases\obj\Debug\Clases.dll
+C:\Users\UCA40420\Downloads\SEMANA13\Clases\obj\Debug\Clases.pdb
